@@ -1,1 +1,16 @@
-
+{
+  "version": 1,
+  "updated": "2026-06-22",
+  "ringtones": [
+    {
+      "id": "iphone-13",
+      "name": "iPhone 13",
+      "url": "https://ar.ringsignaler.net/audio/iphone-13-original-ringtone-413.mp3"
+    },
+    {
+      "id": "oppo",
+      "name": "Oppo",
+      "url": "https://ar.ringsignaler.net/audio/oppo-ringtone-992.mp3"
+    }
+  ]
+}
